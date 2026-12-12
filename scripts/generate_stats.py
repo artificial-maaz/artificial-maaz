@@ -32,8 +32,7 @@ query($login:String!){
 """
 
 # ── palette ──────────────────────────────────────────────────────────────
-BG = "#100d0a"        # card surface (near-black chocolate)
-BORDER = "#2a2219"
+BORDER = "#2a2219"   # streak dividers
 GRID = "#2a2219"
 BEIGE = "#e8dcc4"     # primary text, line, snake
 TAN = "#a08660"       # labels, ring
@@ -130,8 +129,6 @@ def svg_open(w, h):
     return (
         f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
         f'xmlns="http://www.w3.org/2000/svg" font-family="{FONT}">'
-        f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="10" '
-        f'fill="{BG}" stroke="{BORDER}"/>'
     )
 
 
@@ -163,10 +160,12 @@ def streak_card(s):
 
     # current streak (ring + flame)
     x, cy, r = cols[1], 78, 40
-    o.append(f'<circle cx="{x}" cy="{cy}" r="{r}" fill="none" stroke="{TAN}" stroke-width="5"/>')
-    # knock out a gap at 12 o'clock for the flame
-    o.append(f'<circle cx="{x}" cy="{cy-r}" r="12" fill="{BG}"/>')
-    o.append(f'<path d="{FLAME}" transform="translate({x} {cy-r-1})" fill="{BG}" '
+    # ring with a gap at 12 o'clock for the flame (no background to knock out)
+    circ, gap = 2 * 3.14159265 * r, 30
+    o.append(f'<circle cx="{x}" cy="{cy}" r="{r}" fill="none" stroke="{TAN}" stroke-width="5" '
+             f'stroke-dasharray="{circ-gap:.1f} {gap}" stroke-dashoffset="{-gap/2:.1f}" '
+             f'transform="rotate(-90 {x} {cy})"/>')
+    o.append(f'<path d="{FLAME}" transform="translate({x} {cy-r-1})" fill="none" '
              f'stroke="{BEIGE}" stroke-width="2" stroke-linejoin="round"/>')
     o.append(text(x, cy + 11, s["current"], 30, BEIGE, 700))
     o.append(text(x, 146, "Current Streak", 15, BEIGE, 700))
