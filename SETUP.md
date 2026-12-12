@@ -7,8 +7,8 @@ a repo named exactly like your username; its README shows on your profile page).
 README.md
 assets/
   rooftop-hero.svg      the animated night scene (hero)
-  stats-contrib.svg     placeholder — overwritten daily by the stats action
-  stats-langs.svg       placeholder — overwritten daily by the stats action
+  stats-streak.svg      streak card (total · current · longest), refreshed daily
+  stats-graph.svg       full-year weekly contribution graph, refreshed daily
   snake.svg             placeholder — overwritten daily by the snake action
 scripts/
   generate_stats.py     builds the stat cards from the GitHub GraphQL API

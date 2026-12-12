@@ -14,15 +14,15 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C++-000000?style=flat&labelColor=000000&logo=cplusplus&logoColor=c9d1d9" alt="C++" />
-<img src="https://img.shields.io/badge/C-000000?style=flat&labelColor=000000&logo=c&logoColor=c9d1d9" alt="C" />
-<img src="https://img.shields.io/badge/Java-000000?style=flat&labelColor=000000&logo=openjdk&logoColor=c9d1d9" alt="Java" />
-<img src="https://img.shields.io/badge/Python-000000?style=flat&labelColor=000000&logo=python&logoColor=c9d1d9" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-000000?style=flat&labelColor=000000&logo=typescript&logoColor=c9d1d9" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=flat&labelColor=000000&logo=javascript&logoColor=c9d1d9" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-000000?style=flat&labelColor=000000" alt="SQL" />
-<img src="https://img.shields.io/badge/Solidity-000000?style=flat&labelColor=000000&logo=solidity&logoColor=c9d1d9" alt="Solidity" />
-<img src="https://img.shields.io/badge/x86_Assembly-000000?style=flat&labelColor=000000" alt="x86 Assembly" />
+<img src="https://img.shields.io/badge/C++-1c1611?style=flat&labelColor=1c1611&logo=cplusplus&logoColor=e8dcc4" alt="C++" />
+<img src="https://img.shields.io/badge/C-1c1611?style=flat&labelColor=1c1611&logo=c&logoColor=e8dcc4" alt="C" />
+<img src="https://img.shields.io/badge/Java-1c1611?style=flat&labelColor=1c1611&logo=openjdk&logoColor=e8dcc4" alt="Java" />
+<img src="https://img.shields.io/badge/Python-1c1611?style=flat&labelColor=1c1611&logo=python&logoColor=e8dcc4" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-1c1611?style=flat&labelColor=1c1611&logo=typescript&logoColor=e8dcc4" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-1c1611?style=flat&labelColor=1c1611&logo=javascript&logoColor=e8dcc4" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-1c1611?style=flat&labelColor=1c1611" alt="SQL" />
+<img src="https://img.shields.io/badge/Solidity-1c1611?style=flat&labelColor=1c1611&logo=solidity&logoColor=e8dcc4" alt="Solidity" />
+<img src="https://img.shields.io/badge/x86_Assembly-1c1611?style=flat&labelColor=1c1611" alt="x86 Assembly" />
 
 </div>
 
@@ -30,24 +30,24 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&labelColor=000000&logo=nextdotjs&logoColor=c9d1d9" alt="Next.js" />
-<img src="https://img.shields.io/badge/React-000000?style=flat&labelColor=000000&logo=react&logoColor=c9d1d9" alt="React" />
-<img src="https://img.shields.io/badge/Vite-000000?style=flat&labelColor=000000&logo=vite&logoColor=c9d1d9" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind-000000?style=flat&labelColor=000000&logo=tailwindcss&logoColor=c9d1d9" alt="Tailwind" />
-<img src="https://img.shields.io/badge/Node.js-000000?style=flat&labelColor=000000&logo=nodedotjs&logoColor=c9d1d9" alt="Node.js" />
-<img src="https://img.shields.io/badge/FastAPI-000000?style=flat&labelColor=000000&logo=fastapi&logoColor=c9d1d9" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Spring_Boot-000000?style=flat&labelColor=000000&logo=springboot&logoColor=c9d1d9" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat&labelColor=000000&logo=postgresql&logoColor=c9d1d9" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Drizzle-000000?style=flat&labelColor=000000&logo=drizzle&logoColor=c9d1d9" alt="Drizzle" />
-<img src="https://img.shields.io/badge/Redis-000000?style=flat&labelColor=000000&logo=redis&logoColor=c9d1d9" alt="Redis" />
-<img src="https://img.shields.io/badge/k6-000000?style=flat&labelColor=000000&logo=k6&logoColor=c9d1d9" alt="k6" />
-<img src="https://img.shields.io/badge/Docker-000000?style=flat&labelColor=000000&logo=docker&logoColor=c9d1d9" alt="Docker" />
-<img src="https://img.shields.io/badge/Kubernetes-000000?style=flat&labelColor=000000&logo=kubernetes&logoColor=c9d1d9" alt="Kubernetes" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat&labelColor=000000&logo=vercel&logoColor=c9d1d9" alt="Vercel" />
-<img src="https://img.shields.io/badge/Firebase-000000?style=flat&labelColor=000000&logo=firebase&logoColor=c9d1d9" alt="Firebase" />
-<img src="https://img.shields.io/badge/PySide6-000000?style=flat&labelColor=000000&logo=qt&logoColor=c9d1d9" alt="PySide6" />
-<img src="https://img.shields.io/badge/Git-000000?style=flat&labelColor=000000&logo=git&logoColor=c9d1d9" alt="Git" />
-<img src="https://img.shields.io/badge/Linux-000000?style=flat&labelColor=000000&logo=linux&logoColor=c9d1d9" alt="Linux" />
+<img src="https://img.shields.io/badge/Next.js-1c1611?style=flat&labelColor=1c1611&logo=nextdotjs&logoColor=e8dcc4" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-1c1611?style=flat&labelColor=1c1611&logo=react&logoColor=e8dcc4" alt="React" />
+<img src="https://img.shields.io/badge/Vite-1c1611?style=flat&labelColor=1c1611&logo=vite&logoColor=e8dcc4" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind-1c1611?style=flat&labelColor=1c1611&logo=tailwindcss&logoColor=e8dcc4" alt="Tailwind" />
+<img src="https://img.shields.io/badge/Node.js-1c1611?style=flat&labelColor=1c1611&logo=nodedotjs&logoColor=e8dcc4" alt="Node.js" />
+<img src="https://img.shields.io/badge/FastAPI-1c1611?style=flat&labelColor=1c1611&logo=fastapi&logoColor=e8dcc4" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Spring_Boot-1c1611?style=flat&labelColor=1c1611&logo=springboot&logoColor=e8dcc4" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/PostgreSQL-1c1611?style=flat&labelColor=1c1611&logo=postgresql&logoColor=e8dcc4" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Drizzle-1c1611?style=flat&labelColor=1c1611&logo=drizzle&logoColor=e8dcc4" alt="Drizzle" />
+<img src="https://img.shields.io/badge/Redis-1c1611?style=flat&labelColor=1c1611&logo=redis&logoColor=e8dcc4" alt="Redis" />
+<img src="https://img.shields.io/badge/k6-1c1611?style=flat&labelColor=1c1611&logo=k6&logoColor=e8dcc4" alt="k6" />
+<img src="https://img.shields.io/badge/Docker-1c1611?style=flat&labelColor=1c1611&logo=docker&logoColor=e8dcc4" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-1c1611?style=flat&labelColor=1c1611&logo=kubernetes&logoColor=e8dcc4" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Vercel-1c1611?style=flat&labelColor=1c1611&logo=vercel&logoColor=e8dcc4" alt="Vercel" />
+<img src="https://img.shields.io/badge/Firebase-1c1611?style=flat&labelColor=1c1611&logo=firebase&logoColor=e8dcc4" alt="Firebase" />
+<img src="https://img.shields.io/badge/PySide6-1c1611?style=flat&labelColor=1c1611&logo=qt&logoColor=e8dcc4" alt="PySide6" />
+<img src="https://img.shields.io/badge/Git-1c1611?style=flat&labelColor=1c1611&logo=git&logoColor=e8dcc4" alt="Git" />
+<img src="https://img.shields.io/badge/Linux-1c1611?style=flat&labelColor=1c1611&logo=linux&logoColor=e8dcc4" alt="Linux" />
 
 </div>
 
@@ -57,9 +57,11 @@
 
 <div align="center">
 
-<img src="./assets/stats-contrib.svg" height="150" alt="contribution stats" />
-&nbsp;
-<img src="./assets/stats-langs.svg" height="150" alt="most used languages" />
+<img src="./assets/stats-streak.svg" width="800" alt="total contributions, current streak and longest streak" />
+
+<br/><br/>
+
+<img src="./assets/stats-graph.svg" width="800" alt="contribution graph over the last year" />
 
 </div>
 
@@ -70,18 +72,5 @@
 <div align="center">
 
 <img src="./assets/snake.svg" alt="github contribution grid being eaten by a snake" />
-
-</div>
-
----
-
-<p align="center"><samp>// connect</samp></p>
-
-<div align="center">
-
-[**github**](https://github.com/artificial-maaz) &nbsp;·&nbsp; [**email**](mailto:maazhussain.work@gmail.com) &nbsp;·&nbsp; [**linkedin**](https://www.linkedin.com/in/maazhussainfast)
-
-<br/>
-
 
 </div>
