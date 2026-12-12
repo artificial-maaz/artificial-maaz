@@ -93,12 +93,11 @@ def compute(user):
         current += 1
         c_start = day
 
-    # weekly totals for the year graph
-    weekly = [
-        (dt.date.fromisoformat(w["contributionDays"][0]["date"]),
-         sum(d["contributionCount"] for d in w["contributionDays"]))
-        for w in cal["weeks"]
-    ]
+    # daily counts for the month graph: same day last month -> today
+    last = days[-1][0] if days else dt.date.today()
+    first = (last.replace(day=1) - dt.timedelta(days=1)).replace(day=1)
+    first = first.replace(day=min(last.day, (last.replace(day=1) - dt.timedelta(days=1)).day))
+    month = [(d, n) for d, n in days if d >= first]
 
     return {
         "total": cal["totalContributions"],
@@ -107,7 +106,7 @@ def compute(user):
         "c_range": (c_start, c_end) if current else (days[-1][0], None),
         "longest": longest,
         "l_range": (l_start, l_end),
-        "weekly": weekly,
+        "month": month,
     }
 
 
@@ -183,7 +182,7 @@ def streak_card(s):
     return "".join(o)
 
 
-# ── year graph ───────────────────────────────────────────────────────────
+# ── month graph ───────────────────────────────────────────────────────────
 def nice_max(v):
     if v <= 4:
         return 4
@@ -224,13 +223,13 @@ def smooth_path(pts):
     return " ".join(out)
 
 
-def year_graph(s, name):
+def month_graph(s, name):
     w, h = 800, 330
     L, R, T, B = 62, 24, 62, 62
     pw, ph = w - L - R, h - T - B
-    weekly = s["weekly"]
-    vmax = nice_max(max((v for _d, v in weekly), default=0))
-    n = len(weekly)
+    series = s["month"]
+    vmax = nice_max(max((v for _d, v in series), default=0))
+    n = len(series)
 
     def px(i):
         return L + pw * i / max(n - 1, 1)
@@ -250,25 +249,19 @@ def year_graph(s, name):
                  f'stroke="{GRID}" stroke-dasharray="3 3"/>')
         o.append(text(L - 10, y + 4, f"{v:g}", 11, TAN, anchor="end"))
 
-    # month labels at the first week starting in each month
-    seen = set()
-    for i, (d, _v) in enumerate(weekly):
-        key = (d.year, d.month)
-        if i == 0 or key in seen:
-            seen.add(key)
-            continue
-        seen.add(key)
+    # day-of-month labels under every point
+    for i, (d, _v) in enumerate(series):
         x = px(i)
         o.append(f'<line x1="{x:.1f}" y1="{T}" x2="{x:.1f}" y2="{T+ph}" '
                  f'stroke="{GRID}" stroke-dasharray="3 3"/>')
-        o.append(text(x, T + ph + 20, d.strftime("%b"), 11, TAN))
+        o.append(text(x, T + ph + 20, d.day, 11, TAN))
 
     # axis titles
-    o.append(text(w / 2, h - 14, "Weeks", 11, TAN))
+    o.append(text(w / 2, h - 14, "Days", 11, TAN))
     o.append(text(20, T + ph / 2, "Contributions", 11, TAN,
                   extra=f' transform="rotate(-90 20 {T + ph / 2})"'))
 
-    pts = [(px(i), py(v)) for i, (_d, v) in enumerate(weekly)]
+    pts = [(px(i), py(v)) for i, (_d, v) in enumerate(series)]
     line = smooth_path(pts)
     if line:
         o.append(
@@ -293,7 +286,7 @@ def write_all(s, name):
     with open(os.path.join(OUT, "stats-streak.svg"), "w") as f:
         f.write(streak_card(s))
     with open(os.path.join(OUT, "stats-graph.svg"), "w") as f:
-        f.write(year_graph(s, name))
+        f.write(month_graph(s, name))
 
 
 def main():

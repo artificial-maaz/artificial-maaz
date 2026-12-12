@@ -61,7 +61,7 @@
 
 <br/><br/>
 
-<img src="./assets/stats-graph.svg" width="800" alt="contribution graph over the last year" />
+<img src="./assets/stats-graph.svg" width="800" alt="contribution graph over the last month" />
 
 </div>
 

@@ -8,7 +8,7 @@ README.md
 assets/
   rooftop-hero.svg      the animated night scene (hero)
   stats-streak.svg      streak card (total · current · longest), refreshed daily
-  stats-graph.svg       full-year weekly contribution graph, refreshed daily
+  stats-graph.svg       last-month daily contribution graph, refreshed daily
   snake.svg             placeholder — overwritten daily by the snake action
 scripts/
   generate_stats.py     builds the stat cards from the GitHub GraphQL API
