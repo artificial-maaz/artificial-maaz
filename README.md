@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<img src="./assets/stats-streak.svg" width="800" alt="total contributions, current streak and longest streak" />
+<img src="./assets/stats-streak.svg?v=2" width="800" alt="total contributions, current streak and longest streak" />
 
 </div>
 
@@ -84,7 +84,7 @@
 
 <div align="center">
 
-<img src="./assets/stats-graph.svg" width="800" alt="contribution graph over the last month" />
+<img src="./assets/stats-graph.svg?v=2" width="800" alt="contribution graph over the last month" />
 
 </div>
 
