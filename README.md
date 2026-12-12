@@ -53,8 +53,6 @@
 
 ---
 
-<p align="center"><samp>// stats</samp></p>
-
 <div align="center">
 
 <img src="./assets/stats-streak.svg" width="800" alt="total contributions, current streak and longest streak" />
@@ -63,13 +61,7 @@
 
 <img src="./assets/stats-graph.svg" width="800" alt="contribution graph over the last month" />
 
-</div>
-
----
-
-<p align="center"><samp>// activity</samp></p>
-
-<div align="center">
+<br/><br/>
 
 <img src="./assets/snake.svg" alt="github contribution grid being eaten by a snake" />
 
