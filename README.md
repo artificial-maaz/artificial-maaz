@@ -57,11 +57,19 @@
 
 <img src="./assets/stats-streak.svg" width="800" alt="total contributions, current streak and longest streak" />
 
-<br/><br/>
+</div>
+
+---
+
+<div align="center">
 
 <img src="./assets/stats-graph.svg" width="800" alt="contribution graph over the last month" />
 
-<br/><br/>
+</div>
+
+---
+
+<div align="center">
 
 <img src="./assets/snake.svg" alt="github contribution grid being eaten by a snake" />
 
