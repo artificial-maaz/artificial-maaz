@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest main, not the triggering sha: the other asset job may have pushed first
 
       - name: generate contribution snake
         uses: Platane/snk@v3
