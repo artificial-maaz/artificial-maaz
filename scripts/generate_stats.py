@@ -237,7 +237,7 @@ def month_graph(s, name):
         return T + ph * (1 - v / vmax)
 
     o = [svg_open(w, h)]
-    o.append(text(w / 2, 36, f"{name}'s Contribution Graph", 16, BEIGE, 700))
+    o.append(text(w / 2, 36, "Contribution Graph", 16, BEIGE, 700))
 
     # horizontal grid + y ticks
     steps = 5 if vmax % 5 == 0 else 4
