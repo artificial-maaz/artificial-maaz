@@ -23,6 +23,10 @@
 <img src="https://img.shields.io/badge/SQL-1c1611?style=flat&labelColor=1c1611" alt="SQL" />
 <img src="https://img.shields.io/badge/Solidity-1c1611?style=flat&labelColor=1c1611&logo=solidity&logoColor=e8dcc4" alt="Solidity" />
 <img src="https://img.shields.io/badge/x86_Assembly-1c1611?style=flat&labelColor=1c1611" alt="x86 Assembly" />
+<img src="https://img.shields.io/badge/HTML-1c1611?style=flat&labelColor=1c1611&logo=html5&logoColor=e8dcc4" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1c1611?style=flat&labelColor=1c1611&logo=css&logoColor=e8dcc4" alt="CSS" />
+<img src="https://img.shields.io/badge/Bash-1c1611?style=flat&labelColor=1c1611&logo=gnubash&logoColor=e8dcc4" alt="Bash" />
+<img src="https://img.shields.io/badge/PowerShell-1c1611?style=flat&labelColor=1c1611" alt="PowerShell" />
 
 </div>
 
@@ -48,6 +52,23 @@
 <img src="https://img.shields.io/badge/PySide6-1c1611?style=flat&labelColor=1c1611&logo=qt&logoColor=e8dcc4" alt="PySide6" />
 <img src="https://img.shields.io/badge/Git-1c1611?style=flat&labelColor=1c1611&logo=git&logoColor=e8dcc4" alt="Git" />
 <img src="https://img.shields.io/badge/Linux-1c1611?style=flat&labelColor=1c1611&logo=linux&logoColor=e8dcc4" alt="Linux" />
+<img src="https://img.shields.io/badge/Neon-1c1611?style=flat&labelColor=1c1611&logo=neon&logoColor=e8dcc4" alt="Neon" />
+<img src="https://img.shields.io/badge/Better_Auth-1c1611?style=flat&labelColor=1c1611&logo=betterauth&logoColor=e8dcc4" alt="Better Auth" />
+<img src="https://img.shields.io/badge/Zod-1c1611?style=flat&labelColor=1c1611&logo=zod&logoColor=e8dcc4" alt="Zod" />
+<img src="https://img.shields.io/badge/Vitest-1c1611?style=flat&labelColor=1c1611&logo=vitest&logoColor=e8dcc4" alt="Vitest" />
+<img src="https://img.shields.io/badge/PWA-1c1611?style=flat&labelColor=1c1611&logo=pwa&logoColor=e8dcc4" alt="PWA" />
+<img src="https://img.shields.io/badge/ESLint-1c1611?style=flat&labelColor=1c1611&logo=eslint&logoColor=e8dcc4" alt="ESLint" />
+<img src="https://img.shields.io/badge/Pydantic-1c1611?style=flat&labelColor=1c1611&logo=pydantic&logoColor=e8dcc4" alt="Pydantic" />
+<img src="https://img.shields.io/badge/NumPy-1c1611?style=flat&labelColor=1c1611&logo=numpy&logoColor=e8dcc4" alt="NumPy" />
+<img src="https://img.shields.io/badge/pytest-1c1611?style=flat&labelColor=1c1611&logo=pytest&logoColor=e8dcc4" alt="pytest" />
+<img src="https://img.shields.io/badge/Maven-1c1611?style=flat&labelColor=1c1611&logo=apachemaven&logoColor=e8dcc4" alt="Maven" />
+<img src="https://img.shields.io/badge/Flyway-1c1611?style=flat&labelColor=1c1611&logo=flyway&logoColor=e8dcc4" alt="Flyway" />
+<img src="https://img.shields.io/badge/JavaFX-1c1611?style=flat&labelColor=1c1611" alt="JavaFX" />
+<img src="https://img.shields.io/badge/Hardhat-1c1611?style=flat&labelColor=1c1611" alt="Hardhat" />
+<img src="https://img.shields.io/badge/Ganache-1c1611?style=flat&labelColor=1c1611" alt="Ganache" />
+<img src="https://img.shields.io/badge/Web3j-1c1611?style=flat&labelColor=1c1611" alt="Web3j" />
+<img src="https://img.shields.io/badge/SFML-1c1611?style=flat&labelColor=1c1611&logo=sfml&logoColor=e8dcc4" alt="SFML" />
+<img src="https://img.shields.io/badge/GitHub_Actions-1c1611?style=flat&labelColor=1c1611&logo=githubactions&logoColor=e8dcc4" alt="GitHub Actions" />
 
 </div>
 
